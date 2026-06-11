@@ -22,10 +22,10 @@ description: >-
   ⚠️ Port 18812 has no authentication: it gives full control of the logged-in
   trading account. Use on a trusted LAN only.
 developer: Hyperzens
-website: https://github.com/deepinbubblegum/MT5-PI5-Umbrel
+website: https://github.com/deepinbubblegum/Umbrel-MT5-Pi5-app
 dependencies: []
-repo: https://github.com/deepinbubblegum/MT5-PI5-Umbrel
-support: https://github.com/deepinbubblegum/MT5-PI5-Umbrel/issues
+repo: https://github.com/deepinbubblegum/Umbrel-MT5-Pi5-app
+support: https://github.com/deepinbubblegum/Umbrel-MT5-Pi5-app/issues
 gallery:
   - 1.jpg
   - 2.jpg
