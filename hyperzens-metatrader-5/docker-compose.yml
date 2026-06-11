@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/deepinbubblegum/mt5-pi:1.0.0@sha256:PENDING_DIGEST
+    image: ghcr.io/deepinbubblegum/mt5-pi:1.0.0@sha256:ea425bf786adf6d3e594c10a5e87d96d099a86a39a0ef339450852854d7c7735
     restart: on-failure
     stop_grace_period: 30s
     environment:
