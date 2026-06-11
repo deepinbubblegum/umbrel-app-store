@@ -1,0 +1,41 @@
+manifestVersion: 1
+id: hyperzens-metatrader-5
+name: MetaTrader 5
+tagline: The MetaTrader 5 trading terminal, right on your Raspberry Pi
+category: finance
+version: "1.0.0"
+port: 6080
+description: >-
+  Runs the Windows MetaTrader 5 terminal on ARM64 via Hangover (Wine + FEX
+  emulation), displayed in your browser through KasmVNC. MT5 installs
+  automatically on first start (allow ~10 minutes) and your broker login,
+  charts, EAs and indicators persist across restarts.
+
+
+  Also exposes MetaTrader 5's Python API on TCP port 18812 via the mt5linux
+  bridge, so trading bots anywhere on your LAN can connect with no code
+  changes (client side: pip install mt5linux rpyc==5.2.3).
+
+
+  ⚠️ Requires a 4 KB-page kernel. Raspberry Pi 5 boots a 16 KB-page kernel by
+  default — add "kernel=kernel8.img" to /boot/config.txt and reboot first.
+  ⚠️ Port 18812 has no authentication: it gives full control of the logged-in
+  trading account. Use on a trusted LAN only.
+developer: Hyperzens
+website: https://github.com/deepinbubblegum/MT5-PI5-Umbrel
+dependencies: []
+repo: https://github.com/deepinbubblegum/MT5-PI5-Umbrel
+support: https://github.com/deepinbubblegum/MT5-PI5-Umbrel/issues
+gallery:
+  - 1.jpg
+  - 2.jpg
+  - 3.jpg
+path: ""
+defaultUsername: trader
+deterministicPassword: true
+icon: https://cdn.jsdelivr.net/gh/deepinbubblegum/umbrel-app-store@main/hyperzens-metatrader-5/icon.png
+releaseNotes: >-
+  Initial release: MetaTrader 5 (x64) under Hangover 11.9, KasmVNC web
+  desktop, mt5linux Python API bridge on port 18812.
+submitter: Hyperzens
+submission: https://github.com/deepinbubblegum/umbrel-app-store

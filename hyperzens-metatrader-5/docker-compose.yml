@@ -1,0 +1,25 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: hyperzens-metatrader-5_server_1
+      APP_PORT: 6080
+      PROXY_AUTH_ADD: "false"
+
+  server:
+    image: ghcr.io/deepinbubblegum/mt5-pi:1.0.0@sha256:PENDING_DIGEST
+    restart: on-failure
+    stop_grace_period: 30s
+    environment:
+      KASM_USER: trader
+      KASM_PASSWORD: $APP_PASSWORD
+      KASM_REQUIRE_SSL: "false"
+      SCREEN_RESOLUTION: 1920x1080
+      BRIDGE_PORT: "18812"
+      TZ: Asia/Bangkok
+    volumes:
+      - ${APP_DATA_DIR}/data/wine:/home/trader/.wine
+    ports:
+      - "18812:18812"
+    shm_size: "1gb"
